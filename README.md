@@ -1,5 +1,7 @@
 # 🎟️ Cupom da Sorte
 
+[![Testes](https://github.com/GuiRocha07/cupom-da-sorte/actions/workflows/tests.yml/badge.svg)](https://github.com/GuiRocha07/cupom-da-sorte/actions/workflows/tests.yml)
+
 Sistema web de **sorteio ponderado por cupons** para campanhas de vendas: cada cupom é uma chance, e quem compra mais tem mais chances de ganhar.
 
 > Projeto de portfólio inspirado num sistema real que desenvolvi para a empresa onde trabalho. O código foi escrito do zero, e todos os nomes e dados são fictícios.
